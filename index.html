@@ -282,6 +282,8 @@
     .close__tel { font-size: var(--v-t-lg); }
     .foot__more { display: none; }
   }
+  .foot__policy { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; transition: color .16s ease; }
+  .foot__policy:hover, .foot__policy:focus-visible { color: var(--v-accent); }
 </style>
 </head>
 <body>
@@ -516,6 +518,7 @@
           <span>Мастер Кран · {{город}}</span>
           <span data-slot-optional>{{юрлицо}} · ИНН {{ИНН}}</span>
           <span class="foot__more">Сантехник с выездом на дом: течи, смесители, унитазы, засоры, подключение машин</span>
+          <a class="foot__policy" href="policy.html">Политика обработки персональных данных</a>
         </footer>
       </div>
     </section>

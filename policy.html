@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика обработки персональных данных | Мастер Кран</title>
+<meta name="description" content="Политика обработки персональных данных сантехника «Мастер Кран»: заявка, визит мастера и защита данных.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%274%27 y=%274%27 width=%2724%27 height=%2724%27 rx=%277%27 fill=%27%23f07a1f%27/%3E%3Crect x=%2714%27 y=%279%27 width=%274%27 height=%2714%27 rx=%272%27 fill=%27%231c1f23%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1c1f23;--surface:#272b31;--surface-2:#1f2328;--ink:#f0eeea;--soft:#b9bdc3;
+  --acc:#f07a1f;--acc-solid:#f07a1f;--acc-ink:#1a0f05;--acc-soft:rgba(240,122,31,.13);
+  --line:rgba(240,238,234,.15);--law:rgba(240,238,234,.05);--top-bg:rgba(28,31,35,.88);--shadow:rgba(8,10,13,.65);
+  --display:"Oswald","Arial Narrow",system-ui,sans-serif;--text:"Onest","Segoe UI",system-ui,sans-serif;--dw:500;--r:18px;--r-sm:11px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.top{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line);background:var(--top-bg);backdrop-filter:blur(12px)}
+.top__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:var(--dw,600);font-size:clamp(17px,2vw,20px);line-height:1.15;letter-spacing:-.01em}
+.brand i{display:block;width:11px;height:11px;border-radius:50%;background:var(--acc);flex:none}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px;font-weight:600;line-height:1.2;text-decoration:none;transition:border-color .2s,color .2s}
+.back:hover{border-color:var(--acc);color:var(--acc)}
+.hero{position:relative;padding:clamp(44px,7vw,88px) 0 clamp(26px,4vw,40px);overflow:hidden}
+.hero__law{position:absolute;right:-.03em;top:50%;transform:translateY(-50%);font-family:var(--display);font-weight:700;font-size:clamp(120px,19vw,260px);line-height:.85;letter-spacing:-.06em;color:var(--law);pointer-events:none;user-select:none;white-space:nowrap}
+.hero__in{position:relative;z-index:1;max-width:880px}
+.kicker{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.kicker::before{content:"";width:28px;height:2px;background:var(--acc);border-radius:2px}
+h1{margin:0 0 20px;font-family:var(--display);font-weight:var(--dw,600);font-size:clamp(2rem,5vw,3.5rem);line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+.lead{margin:0;max-width:60ch;font-size:clamp(1.05rem,1.6vw,1.22rem);line-height:1.55;color:var(--soft)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin:26px 0 0;padding:0;list-style:none;font-size:13px;color:var(--soft)}
+.meta li{display:inline-flex;align-items:center;gap:8px}
+.meta li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--acc);flex:none}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;padding-bottom:clamp(48px,7vw,96px)}
+.toc{position:sticky;top:96px;padding-top:16px;border-top:2px solid var(--acc)}
+.toc b{display:block;margin-bottom:10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.toc a{display:block;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.35;text-decoration:none;color:var(--soft);transition:color .2s,padding-left .2s}
+.toc a:hover{color:var(--acc);padding-left:4px}
+.doc{min-width:0;padding:clamp(22px,4.2vw,56px);border:1px solid var(--line);border-radius:var(--r);background:var(--surface);box-shadow:0 34px 80px -52px var(--shadow)}
+.doc section{scroll-margin-top:94px}
+.doc section + section{margin-top:34px;padding-top:34px;border-top:1px solid var(--line)}
+h2{display:flex;align-items:baseline;gap:12px;margin:0 0 16px;font-family:var(--display);font-weight:var(--dw,600);font-size:clamp(1.25rem,2.1vw,1.55rem);line-height:1.22;letter-spacing:-.015em}
+h2 span{flex:none;font-family:var(--text);font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--acc)}
+h3{margin:22px 0 8px;font-family:var(--text);font-size:16px;font-weight:700;line-height:1.35}
+p{margin:0 0 12px}
+p:last-child{margin-bottom:0}
+ul,ol{margin:0 0 12px;padding-left:1.25em}
+li + li{margin-top:8px}
+li::marker{color:var(--acc);font-weight:700}
+a.inline{color:var(--acc);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.note{margin:18px 0 0;padding:16px 20px;border-left:3px solid var(--acc);border-radius:0 var(--r-sm) var(--r-sm) 0;background:var(--acc-soft);font-size:15px;line-height:1.55}
+.op{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px 22px;margin:20px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface-2)}
+.op div{min-width:0}
+.op dt{margin:0 0 3px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.op dd{margin:0;font-size:15px;line-height:1.45;overflow-wrap:anywhere}
+.doc__end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:38px;padding-top:30px;border-top:1px solid var(--line)}
+.doc__end p{margin:0;max-width:44ch;font-size:14px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 22px;border-radius:999px;background:var(--acc-solid);color:var(--acc-ink);font-size:14px;font-weight:700;line-height:1.2;text-decoration:none;transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-1px);opacity:.92}
+.foot{border-top:1px solid var(--line);padding:24px 0 38px;color:var(--soft);font-size:13px}
+.foot__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px}
+.foot a{color:var(--soft);text-decoration:underline;text-underline-offset:3px}
+.foot a:hover{color:var(--acc)}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;gap:22px}
+  .toc{position:static;display:flex;flex-wrap:wrap;gap:8px;padding:0;border:0}
+  .toc b{flex:0 0 100%;margin:0}
+  .toc a{padding:8px 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:13px}
+  .toc a:hover{padding-left:13px;border-color:var(--acc)}
+  .hero__law{top:auto;bottom:-.16em;right:-.06em;font-size:clamp(96px,24vw,180px);opacity:.55}
+  .hero{padding-bottom:56px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{width:min(1120px,100% - 28px)}
+  .top__in{min-height:60px}
+  .back{min-height:40px;padding:8px 14px;font-size:13px}
+  .doc{padding:22px 18px}
+  .op{grid-template-columns:1fr;padding:16px}
+  h2{gap:9px}
+  .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="index.html" aria-label="Мастер Кран - на главную"><i aria-hidden="true"></i><span>Мастер Кран</span></a>
+    <a class="back" href="index.html">← На сайт</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap hero__in">
+      <span class="kicker">152-ФЗ · персональные данные</span>
+      <h1>Политика обработки персональных данных</h1>
+      <p class="lead">Как сантехник «Мастер Кран» обрабатывает данные, которые вы оставляете при вызове мастера.</p>
+      <ul class="meta">
+        <li>Редакция от 24.12.2026</li>
+        <li>Сайт: {{адрес сайта}}</li>
+      </ul>
+    </div>
+    <span class="hero__law" aria-hidden="true">152-ФЗ</span>
+  </div>
+
+  <div class="wrap layout">
+    <nav class="toc" aria-label="Содержание">
+      <b>Содержание</b>
+      <a href="#s1">Общие положения</a>
+      <a href="#s2">Какие данные обрабатываем</a>
+      <a href="#s3">Зачем обрабатываем данные</a>
+      <a href="#s4">На каком основании</a>
+      <a href="#s5">Кому передаются данные</a>
+      <a href="#s6">Cookies и аналитика</a>
+      <a href="#s7">Ваши права</a>
+      <a href="#s8">Хранение и защита</a>
+      <a href="#s9">Изменения Политики</a>
+      <a href="#s10">Контакты</a>
+    </nav>
+
+    <article class="doc">
+    <section id="s1">
+      <h2><span>01</span>Общие положения</h2>
+      <p>Настоящая Политика обработки персональных данных (далее - Политика) определяет, как обрабатываются и защищаются данные посетителей сайта {{адрес сайта}} (далее - Сайт).</p>
+      <dl class="op">
+        <div><dt>Оператор</dt><dd>владелец сайта</dd></div>
+        <div><dt>Реквизиты</dt><dd>{{юрлицо}} · ИНН {{ИНН}}</dd></div>
+        <div><dt>Адрес</dt><dd>{{адрес}}, {{город}}</dd></div>
+        <div><dt>Связь</dt><dd>{{телефон}}</dd></div>
+      </dl>
+      <p style="margin-top:18px">Политика подготовлена в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных». Отправляя форму или обращаясь к Оператору, вы подтверждаете, что ознакомились с Политикой.</p>
+    </section>
+    <section id="s2">
+      <h2><span>02</span>Какие данные обрабатываем</h2>
+      <p>Для вызова мастера мы получаем:</p>
+      <ul><li>имя, которым вы представились;</li><li>номер телефона;</li><li>адрес и район выезда;</li><li>описание проблемы: течь, смеситель, унитаз, засор, подключение техники;</li><li>удобное время визита;</li><li>комментарий, а также фото, если вы их прислали.</li></ul>
+      <p>Мы не просим паспортные данные, сведения о здоровье, национальности, религии, политических взглядах, биометрию и данные несовершеннолетних.</p>
+    </section>
+    <section id="s3">
+      <h2><span>03</span>Зачем обрабатываем данные</h2>
+      <p>Данные нужны, чтобы:</p>
+      <ul><li>записать мастера и согласовать время визита;</li><li>уточнить проблему и рассчитать стоимость работ;</li><li>связаться с вами по заявке, выполнить работы и дать гарантию;</li><li>ответить на вопросы по выполненной работе.</li></ul>
+    </section>
+    <section id="s4">
+      <h2><span>04</span>На каком основании</h2>
+      <p>Вы даёте согласие, когда звоните, пишете в мессенджер или переходите по кнопке записи и оставляете свои данные. Данные также нужны для подготовки и выполнения работ по вашей инициативе.</p>
+    </section>
+    <section id="s5">
+      <h2><span>05</span>Кому передаются данные</h2>
+      <p>Данные получает мастер, который выезжает к вам, и сотрудник, который ведёт запись. Если вы переходите по ссылке записи на внешний сервис, данные остаются на его стороне и обрабатываются по его правилам.</p><p>Оператор не продаёт данные и не передаёт их третьим лицам для рекламы.</p>
+    </section>
+    <section id="s6">
+      <h2><span>06</span>Cookies и аналитика</h2>
+      <p>Сайт не подключает счётчики аналитики и рекламные cookies. Технические данные (cookies, IP-адрес, сведения о браузере и устройстве) может обрабатывать хостинг для работы и безопасности Сайта.</p>
+      <p>Вы можете отключить cookies в настройках браузера - на работу страницы это не повлияет.</p>
+    </section>
+    <section id="s7">
+      <h2><span>07</span>Ваши права</h2>
+      <p>Вы вправе:</p>
+      <ul><li>получить сведения о том, какие ваши данные обрабатываются и кому они передаются;</li><li>уточнить, заблокировать или удалить свои данные;</li><li>отозвать согласие на обработку данных в любой момент;</li><li>пожаловаться в Роскомнадзор, если считаете, что ваши права нарушены.</li></ul>
+      <p>Для обращения напишите на <a class="inline" href="mailto:{{почта}}">{{почта}}</a> или позвоните по телефону <a class="inline" href="tel:{{телефон}}">{{телефон}}</a>. Мы ответим в срок, установленный законом. Отзыв согласия не отменяет обработку, которая уже проведена по закону или договору.</p>
+    </section>
+    <section id="s8">
+      <h2><span>08</span>Хранение и защита</h2>
+      <p>Данные хранятся не дольше, чем нужно для целей обработки: до достижения цели, отзыва согласия или окончания срока, установленного законом или договором. После этого данные удаляются или обезличиваются.</p>
+      <p>Оператор принимает правовые, организационные и технические меры для защиты данных от неправомерного доступа, изменения, распространения и уничтожения: ограничивает доступ сотрудников, использует защищённое соединение HTTPS, резервное копирование и парольную защиту учётных записей.</p>
+    </section>
+    <section id="s9">
+      <h2><span>09</span>Изменения Политики</h2>
+      <p>Оператор может обновлять Политику. Новая редакция действует с момента публикации на этой странице. Дата последнего обновления: 24.12.2026.</p>
+    </section>
+    <section id="s10">
+      <h2><span>10</span>Контакты</h2>
+      <p>По вопросам обработки данных пишите на <a class="inline" href="mailto:{{почта}}">{{почта}}</a> или звоните: <a class="inline" href="tel:{{телефон}}">{{телефон}}</a>.</p><p>Оператор: владелец сайта. Адрес: {{адрес}}, {{город}}.</p>
+    </section>
+    <div class="doc__end">
+      <p>Вернуться на сайт можно по кнопке. Политика действует на всех страницах сайта.</p>
+      <a class="btn" href="index.html">Вернуться на сайт</a>
+    </div>
+    </article>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>© 2026 Мастер Кран · Политика обработки персональных данных</span>
+    <span><a href="index.html">На главную</a></span>
+  </div>
+</footer>
+</body>
+</html>
